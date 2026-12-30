@@ -1,8 +1,4 @@
-<a href="https://loru.org">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://loru.org/activity-dark.svg">
-    <img src="https://loru.org/activity-light.svg" width="100%" alt="The commits of every loru project in each week, drawn as one river">
-  </picture>
-</a>
-
-Each stream is a project, and it is wide in the weeks with many commits. The names, numbers and links are on [loru.org](https://loru.org).
+<p align="center">
+  <a href="https://loru.org"><img src="https://loru.org/activity.svg" width="420" alt="A flower of dots. Each dot is a commit to a loru project."></a>
+</p>
+<p align="center">Each dot is a commit. The projects are on <a href="https://loru.org">loru.org</a>.</p>
