@@ -2,7 +2,7 @@
 
 <br>
 
-Nine open-source projects. Each figure is the same four pieces.
+Open-source software you can run yourself. Each figure is the same four pieces.
 How to start each one: [loru.org](https://loru.org)
 
 <br>
